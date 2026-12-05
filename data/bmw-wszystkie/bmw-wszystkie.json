@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T06:41:35.044702",
-    "total_listings": 5980,
+    "last_updated": "2026-12-05T15:00:14.277050",
+    "total_listings": 6010,
     "model": "bmw-wszystkie"
   },
   "listings": {
@@ -1256,23 +1256,27 @@
       "internal_id": 39,
       "title": "BMW X7 xDrive40d mHEV M Sport sport",
       "initial_price": 465181,
-      "current_price": 465181,
+      "current_price": 460575,
       "year": 2026,
       "mileage": 1,
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x7-ID6I0525.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-07-09",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1783624603,
-      "last_scrape_timestamp": 1794053702,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1783624603,
           465181
+        ],
+        [
+          1796482814,
+          460575
         ]
       ],
-      "price_change": 0,
-      "active": false,
+      "price_change": -4606,
+      "active": true,
       "version": "xDrive40d mHEV M Sport sport",
       "short_description": "Skrętna Tylna Oś / Harman Kardon / Pakiet Comfort / Polski salon",
       "fuel_type": "diesel",
@@ -1282,7 +1286,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Warszawa",
-      "created_at": "2026-11-04T14:15:18Z"
+      "created_at": "2026-12-04T09:00:08Z"
     },
     "6146984757": {
       "id": "6146984757",
@@ -4865,9 +4869,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x3-ID6I0p1d.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-07-10",
-      "last_seen": "2026-10-07",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1783676563,
-      "last_scrape_timestamp": 1791376030,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1783676563,
@@ -4879,7 +4883,7 @@
         ]
       ],
       "price_change": -66168,
-      "active": false,
+      "active": true,
       "version": "xM50 mHEV",
       "short_description": "Wentylowane fotele / Kamera 360 / Harman Kardon",
       "fuel_type": "petrol",
@@ -4889,7 +4893,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Warszawa",
-      "created_at": "2026-10-07T07:35:20Z"
+      "created_at": "2026-12-04T09:49:24Z"
     },
     "6149190633": {
       "id": "6149190633",
@@ -16255,9 +16259,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x1-ID6I5AxB.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-07-15",
-      "last_seen": "2026-10-26",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1784114262,
-      "last_scrape_timestamp": 1793016183,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1784114262,
@@ -16273,14 +16277,14 @@
         ]
       ],
       "price_change": -2000,
-      "active": false,
+      "active": true,
       "short_description": "2.0 245KM Xdrive, biel alpejska, bogato wyposażone!",
       "fuel_type": "petrol",
       "gearbox": "automatic",
       "engine_power": 231,
       "engine_capacity": 1998,
       "location": "Koszalin",
-      "created_at": "2026-10-22T08:27:23Z"
+      "created_at": "2026-12-03T12:37:14Z"
     },
     "6149297478": {
       "id": "6149297478",
@@ -17868,9 +17872,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x1-ID6Ia1sp.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1784275141,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1784275141,
@@ -17890,7 +17894,7 @@
         ]
       ],
       "price_change": -4000,
-      "active": false,
+      "active": true,
       "short_description": "Bezwypadkowy BMW X1 U11 X-Drive 28i 2023 2.0 245KM 4x4 Przebieg 55 tys",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -18902,7 +18906,7 @@
         ]
       ],
       "price_change": -2000,
-      "active": true,
+      "active": false,
       "short_description": "M50d 400km G06 Salon PL Bezwypadkowa Mały Przebieg 54000km Full Opcja",
       "fuel_type": "diesel",
       "gearbox": "automatic",
@@ -44144,7 +44148,7 @@
         ]
       ],
       "price_change": -7670,
-      "active": true,
+      "active": false,
       "version": "120",
       "short_description": "Podgrzewane przednie fotele /  Duży rabat / Dowolna konfiguracja",
       "fuel_type": "petrol",
@@ -45272,7 +45276,7 @@
         ]
       ],
       "price_change": -5000,
-      "active": true,
+      "active": false,
       "version": "xDrive40i mHEV",
       "short_description": "BMW X5 40i mHev Salon PL",
       "fuel_type": "petrol",
@@ -46606,7 +46610,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive30d mHEV sport",
       "short_description": "xDrive30d mHEV M Sport sport-automat",
       "fuel_type": "diesel",
@@ -46661,9 +46665,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6I96Lh.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-08-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1785749453,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1785749453,
@@ -47083,7 +47087,7 @@
         ]
       ],
       "price_change": -15000,
-      "active": true,
+      "active": false,
       "version": "750i xDrive sport",
       "short_description": "MPakiet keyLess Dociągi Panorama Wentylowane Fotele P+T Masaże Lasery",
       "fuel_type": "petrol",
@@ -48283,7 +48287,7 @@
         ]
       ],
       "price_change": -40000,
-      "active": true,
+      "active": false,
       "version": "xDrive40d mHEV sport",
       "short_description": "| I właściciel | M Pro | Hak | Gwarancja | Bezwypadkowy | FVAT23% |",
       "fuel_type": "diesel",
@@ -49334,7 +49338,7 @@
         ]
       ],
       "price_change": -2901,
-      "active": true,
+      "active": false,
       "short_description": "BMW Seria 1 F70 120 | 170 KM | Jak nowy | Gwarancja BMW do 2030",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -50312,7 +50316,7 @@
         ]
       ],
       "price_change": -4000,
-      "active": true,
+      "active": false,
       "short_description": "BMW 120",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -51222,9 +51226,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6I6p3s.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-08-06",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1786004593,
-      "last_scrape_timestamp": 1794053702,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1786004593,
@@ -51248,9 +51252,9 @@
         ]
       ],
       "price_change": -1000,
-      "active": false,
+      "active": true,
       "version": "320e xDrive Sport Line",
-      "short_description": "| 320e xDrive Sport Line | HiFi, kokpit Professional | FV 23% |",
+      "short_description": "BMW 320e xDrive Touring PHEV Sport Line",
       "fuel_type": "plugin-hybrid",
       "gearbox": "automatic",
       "engine_power": 204,
@@ -51258,7 +51262,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Dąbrowa Górnicza",
-      "created_at": "2026-11-04T12:02:29Z"
+      "created_at": "2026-12-04T07:39:47Z"
     },
     "6149724020": {
       "id": "6149724020",
@@ -52235,7 +52239,7 @@
         ]
       ],
       "price_change": -6600,
-      "active": true,
+      "active": false,
       "version": "xDrive30e PHEV",
       "short_description": "30E MPakiet PlugIn IconicSound KeyLess AdaptivLED H/K Salon PL FV23%",
       "fuel_type": "plugin-hybrid",
@@ -58474,9 +58478,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x4-ID6I9CU3.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-08-10",
-      "last_seen": "2026-10-23",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1786346279,
-      "last_scrape_timestamp": 1792752620,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1786346279,
@@ -58488,7 +58492,7 @@
         ]
       ],
       "price_change": -8000,
-      "active": false,
+      "active": true,
       "version": "xDrive20d mHEV M Sport sport",
       "short_description": "Pierwszy właściciel stan idealny serwisowany w ASO FV23%, gwarancja",
       "fuel_type": "diesel",
@@ -58498,7 +58502,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Gliwice",
-      "created_at": "2026-10-19T14:26:39Z"
+      "created_at": "2026-12-03T13:02:10Z"
     },
     "6149063010": {
       "id": "6149063010",
@@ -76043,9 +76047,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m4-ID6IdlC2.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-08-24",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1787553739,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1787553739,
@@ -76061,7 +76065,7 @@
         ]
       ],
       "price_change": -10000,
-      "active": false,
+      "active": true,
       "version": "Competition M xDrive sport",
       "short_description": "BMW M4 + koła i dodatki M-performance, PPF",
       "fuel_type": "petrol",
@@ -81145,7 +81149,7 @@
         ]
       ],
       "price_change": -2000,
-      "active": true,
+      "active": false,
       "version": "xDrive30d mHEV sport",
       "short_description": "BMW X5 xDrive30d M",
       "fuel_type": "diesel",
@@ -82185,7 +82189,7 @@
         ]
       ],
       "price_change": -2000,
-      "active": true,
+      "active": false,
       "version": "xDrive30i M Sport sport",
       "short_description": "xDrive30i M-pakiet 258KM Mild Hybrid Shadow Line",
       "fuel_type": "petrol",
@@ -82646,7 +82650,7 @@
         ]
       ],
       "price_change": -2100,
-      "active": true,
+      "active": false,
       "version": "xDrive30d mHEV sport",
       "short_description": "xDrive30d | M Sport | BMW Gazda",
       "fuel_type": "diesel",
@@ -82679,7 +82683,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive30d mHEV sport",
       "short_description": "xDrive30d | M Sport | BMW Gazda",
       "fuel_type": "diesel",
@@ -83972,15 +83976,15 @@
       "internal_id": 2521,
       "title": "BMW X6 xDrive40i mHEV sport",
       "initial_price": 357600,
-      "current_price": 344900,
+      "current_price": 336900,
       "year": 2024,
       "mileage": 77843,
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x6-ID6IbdyH.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-08-30",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1788087655,
-      "last_scrape_timestamp": 1794053702,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1788087655,
@@ -83989,10 +83993,14 @@
         [
           1794053702,
           344900
+        ],
+        [
+          1796482814,
+          336900
         ]
       ],
-      "price_change": -12700,
-      "active": false,
+      "price_change": -8000,
+      "active": true,
       "version": "xDrive40i mHEV sport",
       "short_description": "X6 XDRIVE40I M SPORT MPAKIET",
       "fuel_type": "petrol",
@@ -84002,7 +84010,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Gdańsk",
-      "created_at": "2026-11-04T09:45:08Z"
+      "created_at": "2026-12-04T10:05:04Z"
     },
     "6150266389": {
       "id": "6150266389",
@@ -84740,15 +84748,15 @@
       "internal_id": 2544,
       "title": "BMW X3 xDrive30e PHEV",
       "initial_price": 249900,
-      "current_price": 249900,
+      "current_price": 244900,
       "year": 2025,
       "mileage": 25457,
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x3-ID6IdVKJ.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-08-31",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1788178961,
-      "last_scrape_timestamp": 1795963949,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1788178961,
@@ -84761,10 +84769,14 @@
         [
           1795963949,
           249900
+        ],
+        [
+          1796482814,
+          244900
         ]
       ],
       "price_change": -5000,
-      "active": false,
+      "active": true,
       "short_description": "30e PHEV MPakiet KeyLess Elektryczne Fotele H/K LEDy IconicSound",
       "fuel_type": "plugin-hybrid",
       "gearbox": "automatic",
@@ -86462,9 +86474,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-7-ID6Ie5pX.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1788344516,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1788344516,
@@ -86949,9 +86961,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m3-ID6I6iJQ.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-02",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1788344516,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1788344516,
@@ -86963,7 +86975,7 @@
         ]
       ],
       "price_change": -35000,
-      "active": false,
+      "active": true,
       "version": "Competition xDrive sport",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -88331,9 +88343,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x3-ID6Ief3b.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-03",
-      "last_seen": "2026-10-06",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1788431455,
-      "last_scrape_timestamp": 1791290069,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1788431455,
@@ -88341,7 +88353,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "short_description": "xDrive20d mHEV automat - Od ręki!",
       "fuel_type": "diesel",
       "gearbox": "automatic",
@@ -88350,7 +88362,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Warszawa",
-      "created_at": "2026-10-03T09:11:39Z"
+      "created_at": "2026-12-02T10:31:26Z"
     },
     "6150334231": {
       "id": "6150334231",
@@ -88377,7 +88389,7 @@
         ]
       ],
       "price_change": -10000,
-      "active": true,
+      "active": false,
       "version": "xDrive30d MHEV M Sport sport",
       "fuel_type": "diesel",
       "gearbox": "automatic",
@@ -88760,9 +88772,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m3-ID6IeiPB.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1788517192,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1788517192,
@@ -88852,7 +88864,7 @@
         ]
       ],
       "price_change": -10000,
-      "active": true,
+      "active": false,
       "short_description": "Sprzedam BMW X6M50i 2022 Pierwszy właściciel salon Polska",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -89140,9 +89152,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IejLA.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1788517192,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1788517192,
@@ -89483,7 +89495,7 @@
         ]
       ],
       "price_change": -5100,
-      "active": true,
+      "active": false,
       "version": "xDrive30d mHEV M Sport sport",
       "short_description": "X4 xDrive30d M Sport G02",
       "fuel_type": "diesel",
@@ -89846,9 +89858,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6I02US.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1788601627,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1788601627,
@@ -89879,9 +89891,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6I9fkv.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1788601627,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1788601627,
@@ -91222,9 +91234,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-2-ID6Iej8s.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-06",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1788689007,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1788689007,
@@ -91355,9 +91367,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6Iepm7.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-06",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1788689007,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1788689007,
@@ -91373,7 +91385,7 @@
         ]
       ],
       "price_change": -10000,
-      "active": false,
+      "active": true,
       "version": "xDrive30d mHEV sport",
       "short_description": "BMW X5 xDrive30d mHEV sport",
       "fuel_type": "diesel",
@@ -96899,7 +96911,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive40i",
       "short_description": "xDrive40i 381 KM mHEV - Gotowy do Odbioru - Pakiet M Pro - Kamera 360!",
       "fuel_type": "petrol",
@@ -98067,7 +98079,7 @@
         ]
       ],
       "price_change": 40510,
-      "active": true,
+      "active": false,
       "version": "40d xDrive",
       "short_description": "40d xDrive 303 KM mHEV - Gotowy do Odbioru - Pakiet M Pro - Kamera 360",
       "fuel_type": "diesel",
@@ -98417,7 +98429,7 @@
         ]
       ],
       "price_change": 20000,
-      "active": true,
+      "active": false,
       "version": "740 xDrive",
       "short_description": "Nowa Seria 7 - 740 xDrive 400 KM mHEV - DEMO 2026 - Hak!",
       "fuel_type": "petrol",
@@ -101510,7 +101522,7 @@
         ]
       ],
       "price_change": 17700,
-      "active": true,
+      "active": false,
       "version": "740 xDrive",
       "short_description": "40 xDrive 400 KM mHEV - DEMO 2026 - Nowa Seria 7!",
       "fuel_type": "petrol",
@@ -111128,9 +111140,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-8-ID6IfOdo.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-22",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1790073873,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1790073873,
@@ -111142,7 +111154,7 @@
         ]
       ],
       "price_change": -18000,
-      "active": false,
+      "active": true,
       "short_description": "850i BMW",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -112850,7 +112862,7 @@
         ]
       ],
       "price_change": -3000,
-      "active": true,
+      "active": false,
       "version": "118d M Sport",
       "short_description": "BMW Seria 1 118d M Sport Salon Polska",
       "fuel_type": "diesel",
@@ -119648,15 +119660,15 @@
       "internal_id": 3590,
       "title": "BMW X6M M",
       "initial_price": 385000,
-      "current_price": 345000,
+      "current_price": 335000,
       "year": 2022,
-      "mileage": 38600,
+      "mileage": 44000,
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x6-m-ID6IggOn.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-28",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1790598938,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1790598938,
@@ -119669,6 +119681,10 @@
         [
           1796172748,
           345000
+        ],
+        [
+          1796482814,
+          335000
         ]
       ],
       "price_change": -10000,
@@ -121628,7 +121644,7 @@
         ]
       ],
       "price_change": -10000,
-      "active": true,
+      "active": false,
       "version": "Competition M xDrive sport",
       "short_description": "M4 Competition XDrive SalonPL PakietCarbon/Adaptive-M/HarmanKardon",
       "fuel_type": "petrol",
@@ -123102,9 +123118,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6IgsNQ.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1790768623,
-      "last_scrape_timestamp": 1795963949,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1790768623,
@@ -123112,7 +123128,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "version": "xDrive40i mHEV M Sport sport",
       "short_description": "xDrive40i mHEV M Sport sport-automat - Od ręki!",
       "fuel_type": "petrol",
@@ -123135,9 +123151,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x7-ID6Igthw.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1790768623,
-      "last_scrape_timestamp": 1793629649,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1790768623,
@@ -123145,7 +123161,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "version": "xDrive40i mHEV M Sport sport",
       "short_description": "xDrive40i mHEV M Sport sport-automat - Od ręki!",
       "fuel_type": "petrol",
@@ -123155,7 +123171,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Warszawa",
-      "created_at": "2026-10-30T09:41:31Z"
+      "created_at": "2026-11-29T09:51:06Z"
     },
     "6150871798": {
       "id": "6150871798",
@@ -123201,9 +123217,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x7-ID6IgtfK.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-11-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1790768623,
-      "last_scrape_timestamp": 1793712312,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1790768623,
@@ -123211,7 +123227,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "version": "xDrive40d mHEV M Sport sport",
       "short_description": "xDrive40d mHEV M Sport sport-automat - Od ręki!",
       "fuel_type": "diesel",
@@ -123221,7 +123237,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Warszawa",
-      "created_at": "2026-10-30T09:41:16Z"
+      "created_at": "2026-11-29T09:51:01Z"
     },
     "6145449173": {
       "id": "6145449173",
@@ -124316,7 +124332,7 @@
         ]
       ],
       "price_change": -100,
-      "active": true,
+      "active": false,
       "short_description": "540i xDrive LCI M sport G30",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -124866,9 +124882,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6IgyLE.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1790941337,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1790941337,
@@ -124880,7 +124896,7 @@
         ]
       ],
       "price_change": -15000,
-      "active": false,
+      "active": true,
       "version": "xDrive30d mHEV sport",
       "short_description": "| I właściciel | M Pro | Hak | Gwarancja | Bezwypadkowy | FVAT23% |",
       "fuel_type": "diesel",
@@ -124936,9 +124952,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x1-ID6IgyLP.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-10-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1791024946,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1791024946,
@@ -125436,9 +125452,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m5-ID6IegZK.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-10-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1791024946,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1791024946,
@@ -126745,7 +126761,7 @@
         ]
       ],
       "price_change": -17000,
-      "active": true,
+      "active": false,
       "version": "540d xDrive mHEV",
       "short_description": "| M Pakiet | Driving Assistant Pro | Park Assist Plus | H/K | FVAT23%",
       "fuel_type": "diesel",
@@ -129167,9 +129183,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IgRwX.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-10-06",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1791290069,
-      "last_scrape_timestamp": 1794141309,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1791290069,
@@ -129181,9 +129197,9 @@
         ]
       ],
       "price_change": -3000,
-      "active": false,
+      "active": true,
       "version": "116i M Sport",
-      "short_description": "116i FV23%~Modell M Sport~Fotel sportowy",
+      "short_description": "116i M sport F40",
       "fuel_type": "petrol",
       "gearbox": "automatic",
       "engine_power": 109,
@@ -129191,7 +129207,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Rzeszów",
-      "created_at": "2026-11-05T08:01:28Z"
+      "created_at": "2026-12-05T08:11:08Z"
     },
     "6149850627": {
       "id": "6149850627",
@@ -130635,9 +130651,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IgYRW.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-10-07",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1791376030,
-      "last_scrape_timestamp": 1794235987,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1791376030,
@@ -130645,7 +130661,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "version": "318i",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -130654,7 +130670,7 @@
       "country": "d",
       "country_label": "Niemcy",
       "location": "Dąbrowa Górnicza",
-      "created_at": "2026-11-06T08:42:33Z"
+      "created_at": "2026-12-04T07:40:07Z"
     },
     "6150988361": {
       "id": "6150988361",
@@ -131798,9 +131814,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IgW0p.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-10-07",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1791376030,
-      "last_scrape_timestamp": 1794141309,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1791376030,
@@ -131812,7 +131828,7 @@
         ]
       ],
       "price_change": -5000,
-      "active": false,
+      "active": true,
       "short_description": "| I właściciel | M Sport | Hak | Gwarancja | Bezwypadkowy | FVAT23% |",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -131821,7 +131837,7 @@
       "country": "d",
       "country_label": "Niemcy",
       "location": "Długołęka",
-      "created_at": "2026-11-05T13:51:14Z",
+      "created_at": "2026-12-05T13:53:38Z",
       "version": "120 mHEV"
     },
     "6150974212": {
@@ -138354,7 +138370,7 @@
         ]
       ],
       "price_change": -39100,
-      "active": true,
+      "active": false,
       "version": "xDrive30d mHEV sport",
       "short_description": "xDrive30d | M Pro | BMW Gazda",
       "fuel_type": "diesel",
@@ -143577,9 +143593,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m4-ID6IhFng.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-10-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1792318330,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1792318330,
@@ -143591,7 +143607,7 @@
         ]
       ],
       "price_change": -5000,
-      "active": false,
+      "active": true,
       "version": "Competition M xDrive",
       "short_description": "M4 , doinwestowane, sportowy wydech,zawieszenie. Czarny mat competitio",
       "fuel_type": "petrol",
@@ -146753,7 +146769,7 @@
         ]
       ],
       "price_change": -7000,
-      "active": true,
+      "active": false,
       "short_description": "Bmw 7",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -149699,9 +149715,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6IfBze.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1792752620,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1792752620,
@@ -154580,7 +154596,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "40d xDrive",
       "short_description": "Najwyższy Rabat!",
       "fuel_type": "diesel",
@@ -154628,30 +154644,34 @@
       "internal_id": 4649,
       "title": "BMW Seria 4 430i M Sport",
       "initial_price": 141900,
-      "current_price": 141900,
+      "current_price": 135900,
       "year": 2022,
       "mileage": 43000,
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-4-ID6IizqL.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-10-31",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793188598,
-      "last_scrape_timestamp": 1793446287,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793188598,
           141900
+        ],
+        [
+          1796482814,
+          135900
         ]
       ],
-      "price_change": 0,
-      "active": false,
+      "price_change": -6000,
+      "active": true,
       "version": "430i M Sport",
       "fuel_type": "petrol",
       "gearbox": "automatic",
       "engine_power": 258,
       "engine_capacity": 1998,
       "location": "Pabianice",
-      "created_at": "2026-10-27T14:39:39Z"
+      "created_at": "2026-12-05T13:33:08Z"
     },
     "6151402761": {
       "id": "6151402761",
@@ -154798,9 +154818,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6IdIU6.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793188598,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793188598,
@@ -157786,9 +157806,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ii5Eh.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793275519,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793275519,
@@ -157800,7 +157820,7 @@
         ]
       ],
       "price_change": 17900,
-      "active": false,
+      "active": true,
       "version": "116",
       "short_description": "116 | M Design | BMW Gazda",
       "fuel_type": "petrol",
@@ -158515,7 +158535,7 @@
         ]
       ],
       "price_change": -59516,
-      "active": true,
+      "active": false,
       "version": "xDrive",
       "short_description": "Nowe BMW M5 Touring 727 KM pHEV - Lakier BMW Individual - Hak!",
       "fuel_type": "plugin-hybrid",
@@ -158552,7 +158572,7 @@
         ]
       ],
       "price_change": -63006,
-      "active": true,
+      "active": false,
       "version": "xDrive",
       "short_description": "Nowe BMW M5 Touring - 727 KM PHEV - Gotowy do Odbioru!",
       "fuel_type": "plugin-hybrid",
@@ -159822,7 +159842,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "BMW X2 sDrive25i | 204 KM | 3600 km | Automat | pakiet M Sport",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -161022,23 +161042,27 @@
       "internal_id": 4847,
       "title": "BMW X4 xDrive30d M Sport",
       "initial_price": 249900,
-      "current_price": 249900,
+      "current_price": 244900,
       "year": 2024,
       "mileage": 55200,
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x4-ID6IiY2S.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793629649,
-      "last_scrape_timestamp": 1793799424,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793629649,
           249900
+        ],
+        [
+          1796482814,
+          244900
         ]
       ],
-      "price_change": 0,
-      "active": false,
+      "price_change": -5000,
+      "active": true,
       "version": "xDrive30d M Sport",
       "short_description": "| I właściciel | M Sport | Hak | Gwarancja | Bezwypadkowy | FVAT23% |",
       "fuel_type": "diesel",
@@ -161048,7 +161072,7 @@
       "country": "d",
       "country_label": "Niemcy",
       "location": "Długołęka",
-      "created_at": "2026-11-02T13:52:19Z"
+      "created_at": "2026-12-02T13:52:50Z"
     },
     "6151471628": {
       "id": "6151471628",
@@ -161160,9 +161184,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IiY2J.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793629649,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793629649,
@@ -161289,23 +161313,27 @@
       "internal_id": 4855,
       "title": "BMW M4 Competition M xDrive sport",
       "initial_price": 389000,
-      "current_price": 389000,
+      "current_price": 379000,
       "year": 2023,
       "mileage": 11000,
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m4-ID6IiXg9.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793629649,
-      "last_scrape_timestamp": 1793886595,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793629649,
           389000
+        ],
+        [
+          1796482814,
+          379000
         ]
       ],
-      "price_change": 0,
-      "active": false,
+      "price_change": -10000,
+      "active": true,
       "version": "Competition M xDrive sport",
       "short_description": "BMW M4 Competition xDRIVE 2023 SALON POLSKA",
       "fuel_type": "petrol",
@@ -161313,7 +161341,7 @@
       "engine_power": 510,
       "engine_capacity": 2993,
       "location": "Gorzów Wielkopolski",
-      "created_at": "2026-11-02T11:32:47Z"
+      "created_at": "2026-12-04T19:30:08Z"
     },
     "6150312481": {
       "id": "6150312481",
@@ -161453,9 +161481,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6IiVJL.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793629649,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793629649,
@@ -161679,23 +161707,27 @@
       "internal_id": 4867,
       "title": "BMW X1 sDrive18i M Sport",
       "initial_price": 177900,
-      "current_price": 177900,
+      "current_price": 167900,
       "year": 2026,
       "mileage": 5400,
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x1-ID6IiY26.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793629649,
-      "last_scrape_timestamp": 1793886595,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793629649,
           177900
+        ],
+        [
+          1796482814,
+          167900
         ]
       ],
-      "price_change": 0,
-      "active": false,
+      "price_change": -10000,
+      "active": true,
       "version": "sDrive18i M Sport",
       "short_description": "| I właściciel | M Sport | Gwarancja | Bezwypadkowy | FVAT23% |",
       "fuel_type": "petrol",
@@ -161705,7 +161737,7 @@
       "country": "dk",
       "country_label": "Dania",
       "location": "Długołęka",
-      "created_at": "2026-11-02T13:52:21Z"
+      "created_at": "2026-12-02T13:52:46Z"
     },
     "6149614773": {
       "id": "6149614773",
@@ -162395,9 +162427,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x3-ID6IiWUX.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793629649,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793629649,
@@ -162538,7 +162570,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive40d mHEV",
       "short_description": "BMW X6 40d M-Sport xDrive / FV23% / Polski Salon /Bezwypadkowy",
       "fuel_type": "diesel",
@@ -163171,7 +163203,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "740 xDrive",
       "short_description": "740 xDrive Limuzyna 400 KM mHEV - DEMO 2026 - Pakiet M Sport - Hak!",
       "fuel_type": "petrol",
@@ -163401,7 +163433,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive30d mHEV sport",
       "short_description": "Salon Polska FV23%",
       "fuel_type": "diesel",
@@ -163457,9 +163489,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x7-ID6Ij9UN.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793799424,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793799424,
@@ -163655,9 +163687,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6I30Ie.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793799424,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793799424,
@@ -165745,9 +165777,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IjaYp.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793886595,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793886595,
@@ -166231,9 +166263,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m5-ID6Ijbhh.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793886595,
-      "last_scrape_timestamp": 1794141309,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793886595,
@@ -166241,7 +166273,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "version": "Competition",
       "short_description": "Salon PL. Faktura Vat 23%",
       "fuel_type": "petrol",
@@ -166251,7 +166283,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Wolica",
-      "created_at": "2026-11-04T14:34:41Z"
+      "created_at": "2026-12-04T12:43:35Z"
     },
     "6151540368": {
       "id": "6151540368",
@@ -166618,9 +166650,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6Ijdkz.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793886595,
-      "last_scrape_timestamp": 1793886595,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1793886595,
@@ -166628,7 +166660,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "version": "M340i xDrive mHEV sport",
       "short_description": "M340i xDrive mHEV sport-automat - Od ręki !",
       "fuel_type": "petrol",
@@ -166638,7 +166670,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Warszawa",
-      "created_at": "2026-11-05T07:56:19Z"
+      "created_at": "2026-12-05T08:01:27Z"
     },
     "6151020248": {
       "id": "6151020248",
@@ -167113,7 +167145,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "BMW X2 sDrive25i | 204 KM | 7800 km | Automat | pakiet M Sport",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -167147,7 +167179,7 @@
         ]
       ],
       "price_change": -4000,
-      "active": true,
+      "active": false,
       "short_description": "BMW X2 sDrive25i | 204 KM | 7000 km | Automat | pakiet M Sport",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -167419,23 +167451,27 @@
       "internal_id": 5044,
       "title": "BMW Seria 7",
       "initial_price": 299000,
-      "current_price": 299000,
+      "current_price": 293000,
       "year": 2022,
       "mileage": 48421,
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-7-ID6Ijdy2.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1794053702,
-      "last_scrape_timestamp": 1794141309,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1794053702,
           299000
+        ],
+        [
+          1796482814,
+          293000
         ]
       ],
-      "price_change": 0,
-      "active": false,
+      "price_change": -6000,
+      "active": true,
       "short_description": "740d xDrive Limuzyna pakiet serwisowy przedłużona gwarancja panorama h",
       "fuel_type": "diesel",
       "gearbox": "automatic",
@@ -167444,7 +167480,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Poznań",
-      "created_at": "2026-11-05T08:39:16Z"
+      "created_at": "2026-12-05T09:37:20Z"
     },
     "6151530567": {
       "id": "6151530567",
@@ -167777,23 +167813,27 @@
       "internal_id": 5055,
       "title": "BMW X3 sDrive18d",
       "initial_price": 115900,
-      "current_price": 115900,
+      "current_price": 109900,
       "year": 2021,
       "mileage": 96418,
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x3-ID6IgQx1.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1794053702,
-      "last_scrape_timestamp": 1794141309,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1794053702,
           115900
+        ],
+        [
+          1796482814,
+          109900
         ]
       ],
-      "price_change": 0,
-      "active": false,
+      "price_change": -6000,
+      "active": true,
       "version": "sDrive18d",
       "short_description": "X3 sDrive18d aut # Salon PL # FV23% # Gwarancja",
       "fuel_type": "diesel",
@@ -167803,7 +167843,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Warszawa",
-      "created_at": "2026-11-04T13:13:50Z"
+      "created_at": "2026-12-04T13:16:09Z"
     },
     "6151562909": {
       "id": "6151562909",
@@ -171775,7 +171815,7 @@
     "6151597261": {
       "id": "6151597261",
       "internal_id": 5179,
-      "title": "BMW Seria 3 320i xDrive M Sport",
+      "title": "BMW Seria 3 320i M Sport",
       "initial_price": 184900,
       "current_price": 184900,
       "year": 2025,
@@ -171783,9 +171823,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IjtsF.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-11",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1794235987,
-      "last_scrape_timestamp": 1794403365,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1794235987,
@@ -171793,9 +171833,9 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
-      "version": "320i xDrive M Sport",
-      "short_description": "BMW 320i xDrive Sedan M Sport",
+      "active": true,
+      "version": "320i M Sport",
+      "short_description": "BMW 320i Sedan M Sport",
       "fuel_type": "petrol",
       "gearbox": "automatic",
       "engine_power": 184,
@@ -171803,7 +171843,7 @@
       "country": "d",
       "country_label": "Niemcy",
       "location": "Dąbrowa Górnicza",
-      "created_at": "2026-11-09T09:22:14Z"
+      "created_at": "2026-12-04T10:16:49Z"
     },
     "6151591619": {
       "id": "6151591619",
@@ -178465,22 +178505,26 @@
       "internal_id": 5385,
       "title": "BMW Seria 7",
       "initial_price": 499900,
-      "current_price": 499900,
+      "current_price": 485000,
       "year": 2024,
       "mileage": 34000,
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-7-ID6IjVx4.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1794839350,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1794839350,
           499900
+        ],
+        [
+          1796482814,
+          485000
         ]
       ],
-      "price_change": 0,
+      "price_change": -14900,
       "active": true,
       "short_description": "BMW 740d xDrive M-Pakiet TV FULL FULL FULL Cena nowy 800tys Salon PL",
       "fuel_type": "diesel",
@@ -190195,7 +190239,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive40d mHEV sport",
       "short_description": "X7 xDrive40d mHEV M Sport sport-aut # Salon PL # FV23% VAT # Gwarancja",
       "fuel_type": "diesel",
@@ -192088,7 +192132,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "550e xDrive",
       "fuel_type": "plugin-hybrid",
       "gearbox": "automatic",
@@ -192153,7 +192197,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "M50i",
       "short_description": "Individual | ShadowLine | Carbon | M Technik",
       "fuel_type": "petrol",
@@ -193287,7 +193331,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "228i 2x pakiet M-sport, zawieszenie M-sport, bogata wersja",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -193695,9 +193739,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-4-ID6IkTRc.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1795963949,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1795963949,
@@ -193728,9 +193772,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-4-ID6IkTEd.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1795963949,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1795963949,
@@ -193771,7 +193815,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "430i M Sport sport",
       "short_description": "BMW 430I Gran Coupe Sunset orange metallic",
       "fuel_type": "petrol",
@@ -193794,9 +193838,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IkU7D.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1795963949,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1795963949,
@@ -194103,7 +194147,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "330i xDrive M Sport sport",
       "short_description": "Wygrana licytacja od ubezpieczalni, w transporcie do PL",
       "fuel_type": "petrol",
@@ -194134,7 +194178,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "1 właściciel | M Pro | Pneumatyka | Fotele M | Masaże | Skrętna Oś |",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -194166,7 +194210,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "M50i",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -194287,9 +194331,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-4-ID6IkXZ0.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796061595,
-      "last_scrape_timestamp": 1796172748,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796061595,
@@ -194297,7 +194341,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "version": "M440i xDrive mHEV sport",
       "short_description": "| I właściciel | M Sport | 360° | Gwarancja | Bezwypadkowy | FVAT23% |",
       "fuel_type": "petrol",
@@ -194320,9 +194364,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m4-ID6Il1Iq.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796061595,
-      "last_scrape_timestamp": 1796172748,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796061595,
@@ -194330,7 +194374,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "version": "CS xDrive",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -194353,9 +194397,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6IkWBV.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796061595,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796061595,
@@ -194363,7 +194407,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "version": "xDrive40d",
       "short_description": "MPerformance pakiet lampy laser webasto head up hak",
       "fuel_type": "diesel",
@@ -194396,7 +194440,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive40i mHEV M Sport sport",
       "short_description": "X5 xDrive40i M sport G05",
       "fuel_type": "petrol",
@@ -194429,7 +194473,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive25e M Sport sport",
       "short_description": "BMW X1 xDrive 25e M Sport | Polski Salon | Hybryda | 245KM",
       "fuel_type": "plugin-hybrid",
@@ -194462,7 +194506,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "BMW 220 mHEV Gran Coupé M Pakiet",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -194515,9 +194559,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x3-ID6IkZJD.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796061595,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796061595,
@@ -194556,7 +194600,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "M60i 530 KM | Salon PL | ASO | Bezwypadkowy | PPF | FV 23%",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -194578,9 +194622,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-m-ID6IkVPN.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796061595,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796061595,
@@ -194621,7 +194665,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "M340i xDrive 3.0 (392 KM)|Harman Kardon",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -194653,7 +194697,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "330i xDrive M Sport",
       "short_description": "330i xDrive M Sport  2.0 (245 KM)| Dostęp komfortowy",
       "fuel_type": "petrol",
@@ -194709,9 +194753,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IkZ4i.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796061595,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796061595,
@@ -194719,7 +194763,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "short_description": "120 M Sport 1.5 (170 KM)| Harman Kardon",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -194741,9 +194785,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IkVjM.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796061595,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796061595,
@@ -194805,9 +194849,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6IguwR.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796061595,
-      "last_scrape_timestamp": 1796172748,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796061595,
@@ -194815,7 +194859,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "version": "xDrive30d mHEV sport",
       "short_description": "BMW X5 30d xDrive / Polski Salon / FV 23% / Serwisowany w ASO",
       "fuel_type": "diesel",
@@ -194980,7 +195024,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "M340i xDrive",
       "short_description": "BMW M340i xDrive M PRO! | Salon Polska! | Duży Rabat!",
       "fuel_type": "petrol",
@@ -195013,7 +195057,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "M340i xDrive   3.0 (392 KM)| Szklany dach, elektryczny",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -195078,7 +195122,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive50e",
       "short_description": "X5 50E Plug in Jak nowy",
       "fuel_type": "plugin-hybrid",
@@ -195109,7 +195153,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "420i GPF M Sport sport",
       "short_description": "Coupe * LIFTING 2025 * M Sport * Head Up * Harman * Led * Shadowline",
       "fuel_type": "petrol",
@@ -195160,9 +195204,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6IlbeE.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796172748,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796172748,
@@ -195192,9 +195236,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-m-ID6Il7ze.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796172748,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796172748,
@@ -195225,9 +195269,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-4-ID6IlfmG.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796172748,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796172748,
@@ -195235,7 +195279,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "version": "420d xDrive mHEV M Sport sport",
       "short_description": "Webasto Adaptacyjne Zawieszenie Kamera360 Skóra Merino HeadUp",
       "fuel_type": "diesel",
@@ -195258,9 +195302,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-2-ID6Il3HX.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796172748,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796172748,
@@ -195356,9 +195400,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x1-ID6Il3eV.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796172748,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796172748,
@@ -195366,7 +195410,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "short_description": "BMW X1 28iX F48 stan bardzo dobry",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -195429,7 +195473,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "420d xDrive Sport-Aut M Sport",
       "short_description": "M Sport | Gwarancja BMW | Laserlight | Driving Assistant Pro | xDrive",
       "fuel_type": "diesel",
@@ -195462,7 +195506,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "740d xDrive mHEV M Sport sport",
       "fuel_type": "diesel",
       "gearbox": "automatic",
@@ -195494,7 +195538,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "M50i",
       "short_description": "BMW X5 30d M Sport M PRO! | Autoryzowany Salon BMW! | Duży Rabat!",
       "fuel_type": "petrol",
@@ -195527,7 +195571,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "M50i",
       "short_description": "X5 M60i xDrive M PRO! | 530 KM | Polski Salon | Duży Rabat!",
       "fuel_type": "petrol",
@@ -195583,9 +195627,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x1-ID6Ilnb9.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796277644,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796277644,
@@ -195616,9 +195660,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IlkvG.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796277644,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796277644,
@@ -195648,9 +195692,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m5-ID6Ilomo.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796277644,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796277644,
@@ -195681,9 +195725,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x7-ID6IllUx.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796277644,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796277644,
@@ -195721,7 +195765,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "xDrive Wentyl  Kamera 360 Hak HUD Pano ACC  Harman  VAT23%",
       "fuel_type": "diesel",
       "gearbox": "automatic",
@@ -195753,7 +195797,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive30d mHEV",
       "short_description": "Stan idealny, sprawny 100%, zadbany, felgi 22”",
       "fuel_type": "diesel",
@@ -195768,23 +195812,27 @@
       "internal_id": 5917,
       "title": "BMW X7 M60i xDrive mHEV M Sport Edition sport",
       "initial_price": 223000,
-      "current_price": 223000,
+      "current_price": 150000,
       "year": 2025,
       "mileage": 23000,
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x7-ID6Ilr3Y.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796277644,
-      "last_scrape_timestamp": 1796277644,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796277644,
           223000
+        ],
+        [
+          1796482814,
+          150000
         ]
       ],
-      "price_change": 0,
-      "active": false,
+      "price_change": -73000,
+      "active": true,
       "version": "M60i xDrive mHEV M Sport Edition sport",
       "short_description": "BMW X7 M60i 530 KM | 2025 | 23 tys. km | gwarancja | cesja leasingu",
       "fuel_type": "petrol",
@@ -195817,7 +195865,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "530e PHEV M Sport Edition",
       "short_description": "BMW 530e Touring M Sport Pro gwarancja BMW 2028",
       "fuel_type": "plugin-hybrid",
@@ -195848,7 +195896,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "118i Advantage",
       "short_description": "FV 23%, Promo finansowanie, Live Cockpit, Grzane fotele, Reflektor LED",
       "fuel_type": "petrol",
@@ -195881,7 +195929,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "320d xDrive mHEV M Sport Edition sport",
       "short_description": "Salon PL , Serwis ASO , Gwarancja . Bezwypadkowy + Koła Lato/Zima",
       "fuel_type": "diesel",
@@ -195914,7 +195962,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive40d mHEV",
       "short_description": "REZERWACJA",
       "fuel_type": "diesel",
@@ -195947,7 +195995,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive40d mHEV M Sport sport",
       "short_description": "X7 xDrive40d M sport G07",
       "fuel_type": "diesel",
@@ -196508,7 +196556,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "M60i mHEV sport",
       "short_description": "M60i xDrive M Pro / Wysoki rabat / Od ręki / Leasing i Wynajem",
       "fuel_type": "petrol",
@@ -196531,9 +196579,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m4-ID6IlEOS.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -196564,9 +196612,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlBAy.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -196595,9 +196643,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlvDW.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -196628,9 +196676,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-2-ID6IlBqP.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -196671,7 +196719,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "4x4 po pełnym serwisie olejowym: silnik, skrzynia biegów, napędy",
       "fuel_type": "diesel",
       "gearbox": "automatic",
@@ -196701,7 +196749,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "M135i xDrive Edition Colorvision",
       "short_description": "M135i xDrive | Harman Kardon | Panorama | Zamiana |2020",
       "fuel_type": "petrol",
@@ -196732,7 +196780,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "BMW X5 xDrive45e 394 KM, pneumatyka, laser, head-up, hak, masaże",
       "fuel_type": "plugin-hybrid",
       "gearbox": "automatic",
@@ -196764,7 +196812,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "___NARDO GREY___Individual__M Pakiet__Salon Polska__ASO__Faktura Vat__",
       "fuel_type": "diesel",
       "gearbox": "automatic",
@@ -196796,7 +196844,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "220i M Sport sport",
       "short_description": "BMW 220i Gran Coupé M Sport | B48 2.0 B | Panorama | ACC | 17000km.",
       "fuel_type": "petrol",
@@ -196827,7 +196875,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive40d mHEV",
       "short_description": "xDrive40d 340 KM M Sport | Gwarancja | Faktura VAT 23%",
       "fuel_type": "diesel",
@@ -196850,9 +196898,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IljXa.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -196882,9 +196930,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x3-ID6Ii9aO.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -196915,9 +196963,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IlCkN.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -196947,9 +196995,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IlCt7.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -196979,9 +197027,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x7-ID6I33gw.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -197010,9 +197058,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m5-ID6IlkQA.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -197042,9 +197090,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m5-ID6IlkLP.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -197074,9 +197122,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IlCwL.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -197107,9 +197155,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IlnR9.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -197150,7 +197198,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xM50 mHEV",
       "short_description": "3.0 M50 xDrive (398 KM)  Hak + System kamer 360",
       "fuel_type": "petrol",
@@ -197173,9 +197221,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x6-ID6Iln5g.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -197206,9 +197254,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-7-ID6Ilxec.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -197237,9 +197285,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-m2-ID6IlquK.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -197270,9 +197318,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IgytU.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -197301,9 +197349,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6Ike45.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -197332,9 +197380,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-5-ID6IlkLJ.html",
       "model": "bmw-wszystkie",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366495,
-      "last_scrape_timestamp": 1796366495,
+      "last_scrape_timestamp": 1796482814,
       "price_readings": [
         [
           1796366495,
@@ -197375,7 +197423,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "118i M Sport",
       "short_description": "BMW 118i M Sport | 2022 | Polski salon | Bezwypadkowe | serwis do 2027",
       "fuel_type": "petrol",
@@ -197408,7 +197456,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "Wyprzedaż rocznika 2026 w Bawaria Motors Katowice",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -197440,7 +197488,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "320i Sport Line Shadow",
       "short_description": "Sport-Line Shadow!2.0Twin Power Turbo!Automat!Mineral Grey!Jak Nowa",
       "fuel_type": "petrol",
@@ -197473,7 +197521,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive40d mHEV",
       "short_description": "xDrive40d M Sport 3.0 (303KM| Systemy asystujące kierowcy Plus",
       "fuel_type": "diesel",
@@ -197506,7 +197554,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive30d mHEV M Sport sport",
       "short_description": "xDrive30d M Sport 3.0 (298 KM)| Hak holowniczy, elektryczny",
       "fuel_type": "diesel",
@@ -197539,7 +197587,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "M60i xDrive mHEV sport",
       "short_description": "M60i xDrive | BMW Gazda Katowice",
       "fuel_type": "petrol",
@@ -197572,7 +197620,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "520d xDrive",
       "short_description": "Mpakiet webasto head up el fotele z pamięcią wentylowane carbon",
       "fuel_type": "diesel",
@@ -197605,7 +197653,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "M60i mHEV sport",
       "short_description": "M 60i 530 KM M Pro Hak holowniczy, elektryczny",
       "fuel_type": "petrol",
@@ -197638,7 +197686,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "sDrive18i sport",
       "short_description": "sDrive18i | M Sport | BMW Gazda",
       "fuel_type": "petrol",
@@ -197669,7 +197717,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "M60i xDrive 4.4 (530 KM)| Parking Assistant Professional",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -197701,7 +197749,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive30d mHEV sport",
       "short_description": "| BMW X6 xDrive30d 219 kW (298 KM) – Szary Brooklyn M",
       "fuel_type": "diesel",
@@ -197732,7 +197780,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive30d mHEV sport",
       "short_description": "| BMW X6 xDrive30d 219 kW (298 KM) – Czarny szafir",
       "fuel_type": "diesel",
@@ -197763,7 +197811,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive30d mHEV sport",
       "short_description": "| BMW X6 xDrive30d 219 kW (298 KM) – Czarny Carbon",
       "fuel_type": "diesel",
@@ -197794,7 +197842,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "M35i xDrive",
       "short_description": "M35i xDrive  2.0 (300 KM)| Szklany dach panoramiczny",
       "fuel_type": "petrol",
@@ -197827,7 +197875,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "xDrive40d mHEV sport",
       "fuel_type": "diesel",
       "gearbox": "automatic",
@@ -197835,6 +197883,976 @@
       "engine_capacity": 2993,
       "location": "Katowice",
       "created_at": "2026-12-03T16:22:34Z"
+    },
+    "6152142363": {
+      "id": "6152142363",
+      "internal_id": 5981,
+      "title": "BMW Seria 3 330e M Sport",
+      "initial_price": 32100,
+      "current_price": 32100,
+      "year": 2021,
+      "mileage": 75756,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IlLgD.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          32100
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "330e M Sport",
+      "short_description": "Zadbany | Serwisowany | Bogata wersja wyposażenia",
+      "fuel_type": "plugin-hybrid",
+      "gearbox": "automatic",
+      "engine_power": 292,
+      "engine_capacity": 1998,
+      "location": "Kraków",
+      "created_at": "2026-12-05T11:27:29Z"
+    },
+    "6152143454": {
+      "id": "6152143454",
+      "internal_id": 5982,
+      "title": "BMW X3 xDrive30i GPF M Sport sport",
+      "initial_price": 27900,
+      "current_price": 27900,
+      "year": 2021,
+      "mileage": 53852,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x3-ID6IlLye.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          27900
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "xDrive30i GPF M Sport sport",
+      "short_description": "Bogata wersja | Pewna historia | Zadbany egzemplarz",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 252,
+      "engine_capacity": 1998,
+      "location": "Warszawa",
+      "created_at": "2026-12-05T11:31:50Z"
+    },
+    "6152126799": {
+      "id": "6152126799",
+      "internal_id": 5983,
+      "title": "BMW Seria 3 330i xDrive M Sport sport",
+      "initial_price": 71900,
+      "current_price": 71900,
+      "year": 2020,
+      "mileage": 89647,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IlHdB.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          71900
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "330i xDrive M Sport sport",
+      "short_description": "BMW Series 3 G20 M Sport",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 258,
+      "engine_capacity": 1998,
+      "country": "usa",
+      "country_label": "Stany Zjednoczone",
+      "location": "Warszawa",
+      "created_at": "2026-12-04T11:23:32Z"
+    },
+    "6152130715": {
+      "id": "6152130715",
+      "internal_id": 5984,
+      "title": "BMW Seria 3 330i M Sport",
+      "initial_price": 32100,
+      "current_price": 32100,
+      "year": 2022,
+      "mileage": 76225,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IlIeL.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          32100
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "330i M Sport",
+      "short_description": "M-pack, w drodze do Polski",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 258,
+      "engine_capacity": 1998,
+      "location": "Katowice",
+      "created_at": "2026-12-04T16:51:16Z"
+    },
+    "6151286292": {
+      "id": "6151286292",
+      "internal_id": 5985,
+      "title": "BMW X5 M Competition",
+      "initial_price": 239000,
+      "current_price": 239000,
+      "year": 2021,
+      "mileage": 57000,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-m-ID6Iiaz2.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          239000
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "Competition",
+      "short_description": "BMW X5M Competition",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 625,
+      "engine_capacity": 4395,
+      "location": "Zielona Góra",
+      "created_at": "2026-12-04T13:05:31Z"
+    },
+    "6152142291": {
+      "id": "6152142291",
+      "internal_id": 5986,
+      "title": "BMW X4 xM40d mHEV",
+      "initial_price": 169900,
+      "current_price": 169900,
+      "year": 2021,
+      "mileage": 68800,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x4-ID6IlLft.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          169900
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "xM40d mHEV",
+      "short_description": "FV23%/M40d/Salon PL/Led/Applecarplay/Hak/Serwis",
+      "fuel_type": "diesel",
+      "gearbox": "automatic",
+      "engine_power": 340,
+      "engine_capacity": 2993,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Pozowice",
+      "created_at": "2026-12-05T08:44:46Z"
+    },
+    "6152133854": {
+      "id": "6152133854",
+      "internal_id": 5987,
+      "title": "BMW X1 xDrive25e xLine",
+      "initial_price": 79999,
+      "current_price": 79999,
+      "year": 2021,
+      "mileage": 99900,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x1-ID6IlJ3o.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          79999
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "xDrive25e xLine",
+      "short_description": "Oryginalny lakier, Salon Polska, 1 właściciel, bezwypadkowy, ASO 2026",
+      "fuel_type": "plugin-hybrid",
+      "gearbox": "automatic",
+      "engine_power": 220,
+      "engine_capacity": 1499,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Bełchatów",
+      "created_at": "2026-12-04T15:31:26Z"
+    },
+    "6152141927": {
+      "id": "6152141927",
+      "internal_id": 5988,
+      "title": "BMW Seria 3 330e PHEV M Sport sport",
+      "initial_price": 133999,
+      "current_price": 133999,
+      "year": 2023,
+      "mileage": 99999,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IlL9B.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          133999
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "330e PHEV M Sport sport",
+      "short_description": "2xM Pakiet/Acc/Kam/Hak",
+      "fuel_type": "plugin-hybrid",
+      "gearbox": "automatic",
+      "engine_power": 292,
+      "engine_capacity": 1998,
+      "country": "d",
+      "country_label": "Niemcy",
+      "location": "Myszków",
+      "created_at": "2026-12-05T08:11:12Z"
+    },
+    "6152095039": {
+      "id": "6152095039",
+      "internal_id": 5989,
+      "title": "BMW X7 xDrive40i mHEV M Sport sport",
+      "initial_price": 440000,
+      "current_price": 440000,
+      "year": 2026,
+      "mileage": 1000,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x7-ID6IlyXl.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          440000
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "xDrive40i mHEV M Sport sport",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 381,
+      "engine_capacity": 2998,
+      "location": "Lublin",
+      "created_at": "2026-12-03T12:55:12Z"
+    },
+    "6152080550": {
+      "id": "6152080550",
+      "internal_id": 5990,
+      "title": "BMW X5 M M60i mHEV sport",
+      "initial_price": 397900,
+      "current_price": 397900,
+      "year": 2024,
+      "mileage": 44035,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-m-ID6IlwbE.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          397900
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "M60i mHEV sport",
+      "short_description": "Macao-Blau Podgrzewana kierownica Wentylacja foteli Pneumatyka Panoram",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 530,
+      "engine_capacity": 4395,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Poznań",
+      "created_at": "2026-12-03T08:40:27Z"
+    },
+    "6151442303": {
+      "id": "6151442303",
+      "internal_id": 5991,
+      "title": "BMW X5 xDrive40d mHEV M Sport sport",
+      "initial_price": 415438,
+      "current_price": 415438,
+      "year": 2026,
+      "mileage": 1,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6IiP9l.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          415438
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "xDrive40d mHEV M Sport sport",
+      "short_description": "xDrive40d mHEV 340 KM M Sport sport-automat",
+      "fuel_type": "diesel",
+      "gearbox": "automatic",
+      "engine_power": 352,
+      "engine_capacity": 2993,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Warszawa",
+      "created_at": "2026-11-29T11:11:20Z"
+    },
+    "6151440220": {
+      "id": "6151440220",
+      "internal_id": 5992,
+      "title": "BMW Seria 3 318i M Sport Edition",
+      "initial_price": 144900,
+      "current_price": 144900,
+      "year": 2024,
+      "mileage": 56700,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IiOBK.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          144900
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "318i M Sport Edition",
+      "short_description": "318i M sport G20",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 156,
+      "engine_capacity": 1998,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Rzeszów",
+      "created_at": "2026-11-29T09:01:27Z"
+    },
+    "6152132223": {
+      "id": "6152132223",
+      "internal_id": 5993,
+      "title": "BMW Seria 2 218i M Sport",
+      "initial_price": 105000,
+      "current_price": 105000,
+      "year": 2024,
+      "mileage": 55000,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-2-ID6IlID5.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          105000
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "218i M Sport",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 136,
+      "engine_capacity": 1499,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Więckowice",
+      "created_at": "2026-12-04T14:35:43Z"
+    },
+    "6148539380": {
+      "id": "6148539380",
+      "internal_id": 5994,
+      "title": "BMW Seria 4 M440i mHEV sport",
+      "initial_price": 215000,
+      "current_price": 215000,
+      "year": 2021,
+      "mileage": 71000,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-4-ID6I6DY0.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          215000
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "M440i mHEV sport",
+      "short_description": "BMW M440i 374KM",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 374,
+      "engine_capacity": 2998,
+      "country": "d",
+      "country_label": "Niemcy",
+      "location": "Piła",
+      "created_at": "2026-12-05T08:05:09Z"
+    },
+    "6152143825": {
+      "id": "6152143825",
+      "internal_id": 5995,
+      "title": "BMW X3 xDrive20d mHEV",
+      "initial_price": 239900,
+      "current_price": 239900,
+      "year": 2026,
+      "mileage": 9667,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x3-ID6IlLEd.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          239900
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "xDrive20d mHEV",
+      "short_description": "BMW X3 xDrive20d M Pakiet | 2026 | Serwisy do 2031r. W CENIE!",
+      "fuel_type": "diesel",
+      "gearbox": "automatic",
+      "engine_power": 197,
+      "engine_capacity": 1995,
+      "location": "Lublin",
+      "created_at": "2026-12-05T10:14:24Z"
+    },
+    "6145188226": {
+      "id": "6145188226",
+      "internal_id": 5996,
+      "title": "BMW Seria 3 318i M Sport",
+      "initial_price": 169900,
+      "current_price": 169900,
+      "year": 2025,
+      "mileage": 5,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6HSAb8.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          169900
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "318i M Sport",
+      "short_description": "318i Limuzyna OD RĘKI!",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 156,
+      "engine_capacity": 1998,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Dąbrowa Górnicza",
+      "created_at": "2026-12-04T08:09:01Z"
+    },
+    "6152055056": {
+      "id": "6152055056",
+      "internal_id": 5997,
+      "title": "BMW 1M",
+      "initial_price": 155000,
+      "current_price": 155000,
+      "year": 2023,
+      "mileage": 19550,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-1m-ID6Iloys.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          155000
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "short_description": "Salon Polska, 19500 km, pierwszy wlaściciel, gwarancja BMW do 20",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 306,
+      "engine_capacity": 1998,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Nowa Sól",
+      "created_at": "2026-12-02T15:24:43Z"
+    },
+    "6150652931": {
+      "id": "6150652931",
+      "internal_id": 5998,
+      "title": "BMW Seria 4 430i xDrive M Sport",
+      "initial_price": 229900,
+      "current_price": 229900,
+      "year": 2024,
+      "mileage": 34850,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-4-ID6IfwNx.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          229900
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "430i xDrive M Sport",
+      "short_description": "BMW 430i xDrive M-Sport / Polski Salon / FV23% / Bezwypadkowy /",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 258,
+      "engine_capacity": 1998,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Częstochowa",
+      "created_at": "2026-12-04T13:01:14Z"
+    },
+    "6152138563": {
+      "id": "6152138563",
+      "internal_id": 5999,
+      "title": "BMW Seria 4 420i M Sport",
+      "initial_price": 139990,
+      "current_price": 139990,
+      "year": 2021,
+      "mileage": 65509,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-4-ID6IlKhl.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          139990
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "420i M Sport",
+      "short_description": "20i, Coupe, M Sport, FV23%, Salon PL, I Wł., Bezwypadkowy, ASO, Szyber",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 184,
+      "engine_capacity": 1998,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Jawczyce",
+      "created_at": "2026-12-04T20:50:43Z"
+    },
+    "6152127983": {
+      "id": "6152127983",
+      "internal_id": 6000,
+      "title": "BMW Seria 1 120 mHEV",
+      "initial_price": 144300,
+      "current_price": 144300,
+      "year": 2026,
+      "mileage": 1,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IlHvH.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          144300
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "120 mHEV",
+      "short_description": "120 M Sport 1.5 (170 KM)| Dostęp komfortowy 0,00 S0430 Pakiet dodatkow",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 170,
+      "engine_capacity": 1499,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Chorzów",
+      "created_at": "2026-12-04T11:52:24Z"
+    },
+    "6151537788": {
+      "id": "6151537788",
+      "internal_id": 6001,
+      "title": "BMW X3 xDrive30e PHEV",
+      "initial_price": 285292,
+      "current_price": 285292,
+      "year": 2026,
+      "mileage": 1,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x3-ID6IjdZq.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          285292
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "xDrive30e PHEV",
+      "short_description": "xDrive30e PHEV automat - Od ręki!",
+      "fuel_type": "plugin-hybrid",
+      "gearbox": "automatic",
+      "engine_power": 299,
+      "engine_capacity": 1998,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Warszawa",
+      "created_at": "2026-12-05T10:31:38Z"
+    },
+    "6151946538": {
+      "id": "6151946538",
+      "internal_id": 6002,
+      "title": "BMW X5 xDrive40i mHEV M Sport Edition sport",
+      "initial_price": 150000,
+      "current_price": 150000,
+      "year": 2023,
+      "mileage": 39957,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6IkVka.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          150000
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "xDrive40i mHEV M Sport Edition sport",
+      "short_description": "Cesja Leasingu X5 40i MhEV 381km Salon Pl zamiana Mpro + carbonZamiana",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 381,
+      "engine_capacity": 2998,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Środa Wielkopolska",
+      "created_at": "2026-11-29T17:30:32Z"
+    },
+    "6152138803": {
+      "id": "6152138803",
+      "internal_id": 6003,
+      "title": "BMW X6 xDrive30d M Sport",
+      "initial_price": 269000,
+      "current_price": 269000,
+      "year": 2024,
+      "mileage": 90000,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x6-ID6IlKld.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          269000
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "xDrive30d M Sport",
+      "short_description": "Bmw X6 3.0TD M-Pakiet~Panoram~MONITORY~Head-Up~1-WŁAŚC~FULL",
+      "fuel_type": "diesel",
+      "gearbox": "automatic",
+      "engine_power": 298,
+      "engine_capacity": 2993,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Kuczki Kolonia",
+      "created_at": "2026-12-04T21:20:47Z"
+    },
+    "6152123813": {
+      "id": "6152123813",
+      "internal_id": 6004,
+      "title": "BMW Seria 1 123 mHEV xDrive",
+      "initial_price": 176256,
+      "current_price": 176256,
+      "year": 2026,
+      "mileage": 1,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IlGrr.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          176256
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "123 mHEV xDrive",
+      "short_description": "123 xDrive M Sport 2.0 (218 KM)| Systemy asystujące kierowcy",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 218,
+      "engine_capacity": 1998,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Chorzów",
+      "created_at": "2026-12-04T10:14:14Z"
+    },
+    "6152126204": {
+      "id": "6152126204",
+      "internal_id": 6005,
+      "title": "BMW X3",
+      "initial_price": 119999,
+      "current_price": 119999,
+      "year": 2022,
+      "mileage": 82833,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x3-ID6IlH40.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          119999
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "short_description": "2.0 benzyna mhev 184 KM xDrive aut FV Vat 23%",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 184,
+      "engine_capacity": 1998,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Gdańsk",
+      "created_at": "2026-12-04T11:10:23Z"
+    },
+    "6151868912": {
+      "id": "6151868912",
+      "internal_id": 6006,
+      "title": "BMW X5",
+      "initial_price": 489635,
+      "current_price": 489635,
+      "year": 2026,
+      "mileage": 1,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-x5-ID6IkC88.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          489635
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "short_description": "Od ręki | M Pro | Bowers & Wilkins | Pneumatyka",
+      "fuel_type": "diesel",
+      "gearbox": "automatic",
+      "engine_power": 313,
+      "engine_capacity": 2993,
+      "location": "Warszawa",
+      "created_at": "2026-12-02T09:09:15Z"
+    },
+    "6152142879": {
+      "id": "6152142879",
+      "internal_id": 6007,
+      "title": "BMW Seria 4 420i M Sport sport",
+      "initial_price": 147900,
+      "current_price": 147900,
+      "year": 2024,
+      "mileage": 41600,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-4-ID6IlLoX.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          147900
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "420i M Sport sport",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 184,
+      "engine_capacity": 1998,
+      "country": "b",
+      "country_label": "Belgia",
+      "location": "Wrocław",
+      "created_at": "2026-12-05T09:19:54Z"
+    },
+    "6150975311": {
+      "id": "6150975311",
+      "internal_id": 6008,
+      "title": "BMW Seria 2 218i",
+      "initial_price": 119400,
+      "current_price": 119400,
+      "year": 2024,
+      "mileage": 26359,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-2-ID6IgRFd.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          119400
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "218i",
+      "short_description": "218i",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 136,
+      "engine_capacity": 1499,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Olsztyn",
+      "created_at": "2026-12-04T16:25:04Z"
+    },
+    "6152039423": {
+      "id": "6152039423",
+      "internal_id": 6009,
+      "title": "BMW Seria 1 116",
+      "initial_price": 118600,
+      "current_price": 118600,
+      "year": 2026,
+      "mileage": 1,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ilkuj.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          118600
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "116",
+      "short_description": "116  1.5 (122 KM)| Systemy asystujące kierowcy",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 122,
+      "engine_capacity": 1499,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Chorzów",
+      "created_at": "2026-12-02T09:50:35Z"
+    },
+    "6152088555": {
+      "id": "6152088555",
+      "internal_id": 6010,
+      "title": "BMW Seria 1 116",
+      "initial_price": 128800,
+      "current_price": 128800,
+      "year": 2026,
+      "mileage": 1,
+      "url": "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IlxgL.html",
+      "model": "bmw-wszystkie",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_scrape_timestamp": 1796482814,
+      "last_scrape_timestamp": 1796482814,
+      "price_readings": [
+        [
+          1796482814,
+          128800
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "116",
+      "short_description": "116 M Design  1.5 (122 KM)| Systemy asystujące kierowcy",
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 122,
+      "engine_capacity": 1499,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Chorzów",
+      "created_at": "2026-12-03T11:27:53Z"
     }
   }
 }
